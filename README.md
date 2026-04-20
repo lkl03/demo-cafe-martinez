@@ -1,2 +1,7 @@
-# demo-cafe-martinez
-Demo web para Café Martínez — diseñada por eterlab.
+# Café Martínez
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
